@@ -13,7 +13,7 @@ module.exports = (env, argv) => {
       path: path.resolve(__dirname, 'dist'),
       filename: isProduction ? 'js/[name].[contenthash:8].js' : 'js/[name].js',
       chunkFilename: isProduction ? 'js/[name].[contenthash:8].chunk.js' : 'js/[name].chunk.js',
-      publicPath: '/',
+      publicPath: '/management-system/',
       assetModuleFilename: 'assets/[name].[contenthash:8][ext]'
     },
     resolve: {
@@ -82,7 +82,7 @@ module.exports = (env, argv) => {
       }),
       new webpack.DefinePlugin({
         'process.env': {
-          BASE_URL: JSON.stringify('/')
+          BASE_URL: JSON.stringify('/management-system/')
         }
       })
     ],
